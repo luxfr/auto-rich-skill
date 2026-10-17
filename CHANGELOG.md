@@ -6,6 +6,12 @@ All balances, transactions, reports and demonstration quotes described here are 
 
 Based on PRD V1.2 dated 2026-10-17. This entry describes the local P0 scope; it is not a public release announcement, host-installation claim, or test-pass certificate. Consult the development log and actual test output for verification status.
 
+### Delivery follow-up — 2026-10-17
+
+- Restored the original P0 ZIP and complete Git bundle, verified source integrity, and reran all 65 tests plus syntax compilation successfully on Linux / Python 3.12.14 before and after the private source upload.
+- Created the authorized private [luxfr/auto-rich-skill](https://github.com/luxfr/auto-rich-skill) repository and uploaded the complete P0 source through the GitHub API. Remote commit `b2719baf69bb25368e51863ced4c9cc0d80b4087` has the same 24-file tree as the original P0 archive.
+- Updated delivery and acceptance documentation; local Agent-host installation is deferred at the user's request. Licensing and P1 automation remain unchanged.
+
 ### Added
 
 - Python 3.11+ standard-library CLI for account initialization, balance, manual simulated top-ups/payday, transaction history, display currency and manual daily reports.
@@ -21,7 +27,7 @@ Based on PRD V1.2 dated 2026-10-17. This entry describes the local P0 scope; it 
 
 - Scheduler adapters, automatic simulated-credit rules, run idempotency and notifications are P1; no automation is enabled.
 - Actual host installation and compatibility verification require a selected supported host.
-- MIT license adoption, public GitHub repository creation, pushes and releases require owner approval.
+- MIT license adoption, changing the repository to public, public releases and any uploads outside the authorized private repository require owner approval.
 
 ### Documentation verification
 

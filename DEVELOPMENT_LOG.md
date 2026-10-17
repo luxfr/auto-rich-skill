@@ -1,5 +1,28 @@
 # Development log
 
+## 2026-10-17 — Restored delivery and private repository upload
+
+### Scope and verified status
+
+- Continue P0 testing, documentation and delivery packaging. The owner authorized creating and uploading to the private repository [luxfr/auto-rich-skill](https://github.com/luxfr/auto-rich-skill); local Agent-host installation is deferred.
+- Repository creation and private visibility are confirmed. The remote was initialized with `.gitignore` at `eff0b9682e058cd530246ec877ef759c3d73892d`. The complete 24-file P0 source was then uploaded at `b2719baf69bb25368e51863ced4c9cc0d80b4087`; its tree `c8f92c7b98a644eefa23590db4b6ca366892ed74` exactly matches the original P0 source tree. No public release, license adoption or schedule activation is implied.
+- Source import uses the GitHub API. The original P0 commit identity is retained only in the archival bundle; GitHub is the canonical history for this follow-up. The new source ZIP will not contain a divergent local bundle. It will include a Chinese handoff and a manifest identifying the verified remote commit and tree.
+- Restored the original `auto-rich-skill-P0-2026-10-17.zip` (102,930 bytes). Its SHA-256 is `82091ce908ab371e6c3f533f3c09ccc8e33c1fd69152f0a9b3206ef230fe54d7`, matching the original handoff.
+- The bundled Git history verifies as complete. Restored `main` is `12b0d6d10ecde6dfb4b533130b67a986119bf909`; all 24 tracked files match the ZIP source exactly. The restored worktree was clean and `git fsck --full` passed.
+- Reran `python3 -m unittest discover -s tests -v`: 65 tests passed in 18.991 seconds, 0 failures and 0 skips. `python3 -m compileall -q src tests` passed. Environment: Linux / Python 3.12.14 / Git 2.52.0. Only temporary synthetic accounts were used.
+- Updated README, acceptance report and change log to record the verified private P0 upload and deferred local installation. No runtime implementation changes have been made in this follow-up.
+- After the P0 upload, reran the complete suite: 65 tests passed in 14.827 seconds, 0 failures and 0 skips; syntax compilation passed again. Re-executed all three documented synthetic CLI scenarios and checked informational scheduling without creating a ledger.
+- Validated both example JSON files, Skill frontmatter/entrypoint, local Markdown links and `git diff --check`. Reviewed the 24-file tracked inventory: `data/` contains only `.gitkeep`, and no common credential/private-key patterns were found. Private runtime state, caches and local authentication files are excluded from delivery.
+
+### Next-start checkpoint
+
+1. Read the latest `HANDOFF_CN.txt` and `DELIVERY_MANIFEST.json` supplied with the delivery ZIP when available. Verify the recorded GitHub commit/tree and source hashes; use GitHub as the canonical history and retain the original P0 bundle only as an archive.
+2. If a fresh Git clone is used, inspect `git status`, the current branch and remote commit before edits. If a ZIP is used, verify its source against the manifest. The handoff records the final packaging and extracted-source test results; do not repeat an upload or rebuild that is already verified complete.
+3. Follow the owner's latest requested task. Before changing implementation, run the full test suite with temporary synthetic accounts; rerun affected tests and all aggregate checks before a new delivery. Create another package only when the requested work calls for it, preserving private-data exclusions.
+4. Local Agent-host installation is deferred for this round. Keep P1 automation disabled and licensing pending; those decisions require separate owner direction.
+
+The earlier sections below record the original P0 delivery and its then-current status.
+
 ## 2026-10-17 — P0 implementation and review
 
 ### Scope and source of truth

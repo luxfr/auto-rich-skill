@@ -12,11 +12,33 @@
 
 P1 调度与自动规则尚未实现，默认关闭。`schedule status` 和 `schedule guidance` 只返回状态及配置指导，均不要求已有账本。详细边界见 [P1 计划](docs/P1_PLAN.md)。
 
+### 仓库与交付状态
+
+私有仓库 [luxfr/auto-rich-skill](https://github.com/luxfr/auto-rich-skill) 已创建，P0 完整源码已上传并核对：[首次源码提交](https://github.com/luxfr/auto-rich-skill/commit/b2719baf69bb25368e51863ced4c9cc0d80b4087) 的 24 个跟踪文件与原始 P0 一致。原始交付包中的 Git bundle 保留为归档，后续以 GitHub 远端历史为准。此项目尚未公开发布，许可证仍待确认。
+
+本轮按用户安排暂缓本地 Agent 宿主安装。CLI 的云端测试结果见 [验收报告](docs/ACCEPTANCE.md)；宿主安装与兼容性尚未验证。
+
 ## 快速开始
 
 需要 Python **3.11+**。金额使用 `Decimal`，持久化使用 JSON；无需安装第三方 Python 包。非 UTC 时区需要系统提供对应的 IANA 时区数据。以下命令在项目根目录执行，示例使用 POSIX shell。
 
 本轮实际验证环境为 **Linux / Python 3.12.14**。Python 3.11 是目标最低兼容版本，尚未单独跑过该解释器；Windows 文件锁路径已实现但未在 Windows 执行验证。macOS 与具体 Agent 宿主的兼容性也尚未验证。
+
+先取得源码。克隆私有仓库需要使用具有访问权限的 GitHub 账号，并完成 Git 认证：
+
+```bash
+git clone https://github.com/luxfr/auto-rich-skill.git
+cd auto-rich-skill
+```
+
+也可以在一个空目录中解压本次交付 ZIP，再进入源码目录；此方式无需 GitHub 认证：
+
+```bash
+unzip auto-rich-skill-P0-private-2026-10-17.zip
+cd auto-rich-skill
+```
+
+ZIP 外层的 `HANDOFF_CN.txt` 与 `DELIVERY_MANIFEST.json` 记录打包时已核对的远端提交、源码树与逐文件校验值。下载后再按下面的命令运行；取得源码不会自动安装 Agent Skill。
 
 ```bash
 python3 --version
@@ -159,7 +181,7 @@ python3 -m unittest discover -s tests -v
 - 个人账本、归档、本地配置、环境变量、密钥与令牌均不得提交。`.gitignore` 是辅助防线，不能阻止已被跟踪的文件泄漏。
 - 示例只能使用合成账户和合成数据。公开截图也必须清除个人账户名、路径及其他私人信息。
 - GitHub Actions 可用于测试与合成演示；不要让公开工作流维护个人账本、打印私人余额或上传私人归档。
-- 公开仓库创建、推送、发布与许可证采用都须经所有者确认。本项目没有进行这些动作。
+- 本轮已按授权创建上述私有仓库并上传 P0 源码，远端源码树核对通过。公开仓库、公开发布与许可证采用仍须经所有者确认。
 
 ## 许可状态
 
