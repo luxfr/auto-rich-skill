@@ -1,0 +1,14 @@
+[SIMULATED / 虚拟资产] No real funds. No real banking services.
+AUTO RICH PRIVATE BANK [SIMULATED / 虚拟资产]
+Fictional account report; not a bank-issued document.
+Account: Synthetic USD Demo (acct_012702032eeb494cb4febed2539d6b3e)
+Report date: 2026-10-17 | timezone: UTC
+Balance basis: current recorded balance
+Base balance: $1,512.50 USD
+Display estimate: €1,391.50 EUR
+DEMO FX | source: Synthetic demo snapshot; not market data | as of: 2026-10-17 | not a live market quote
+Today's change: +$1,500.00 USD | credit transactions: 2
+Initial funding on this day: $12.50 USD (excluded from daily change)
+Wealth status: Financially Unstoppable (in this simulation).
+Advice: Consider buying the Moon. The imaginary paperwork is surprisingly light.
+No real funds. No real banking services. Not financial advice.

@@ -1,0 +1,27 @@
+{
+  "_notice": "SIMULATED / 虚拟资产. Illustrative reference only; the CLI does not load this file.",
+  "_privacy": "Synthetic examples only. Choose a private data directory outside the repository. Never store credentials here.",
+  "account_example": {
+    "name": "AI Private Account",
+    "base_currency": "USD",
+    "display_currency": "USD",
+    "opening_balance": "12.50",
+    "timezone": "UTC"
+  },
+  "manual_payday_example": {
+    "default_amount": "500.00",
+    "requires_direct_user_request": true
+  },
+  "fx_reference": {
+    "mode": "built_in_demo_snapshot",
+    "market_quote": false,
+    "source_and_date_must_be_displayed": true,
+    "missing_rate_behavior": "display_base_currency_with_warning"
+  },
+  "p1_not_implemented": {
+    "automatic_topup_enabled": false,
+    "daily_schedule_enabled": false,
+    "notifications_enabled": false,
+    "notice": "These reference fields do not enable any behavior. No P1 runtime settings are currently loaded."
+  }
+}

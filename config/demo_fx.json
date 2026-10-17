@@ -1,0 +1,13 @@
+{
+  "kind": "DEMO",
+  "source": "Synthetic demo snapshot; not market data",
+  "as_of": "2026-10-17",
+  "base": "USD",
+  "rates": {
+    "USD": "1",
+    "CNY": "7.20",
+    "EUR": "0.92",
+    "JPY": "150",
+    "GBP": "0.78"
+  }
+}
