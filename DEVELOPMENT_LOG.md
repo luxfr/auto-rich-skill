@@ -1,5 +1,12 @@
 # Development log
 
+## 2026-10-18 — GitHub introduction copy
+
+- Updated the README opening at the owner's request, using a formal, deadpan institutional tone (「一本正经、煞有其事」).
+- Preserved the explicit simulation disclosure, actual P0 manual-operation scope, P1 limitations, installation instructions and licensing status.
+- Documentation-only change; no runtime code, account data, automation or repository visibility changes. Reviewed the README/log diff and verified the saved GitHub contents; runtime tests were not rerun for this copy-only change.
+- The 2026-10-17 downloadable ZIP remains the previously verified snapshot; this README update is available on GitHub. Resume from the current remote revision rather than treating the older ZIP as the latest documentation.
+
 ## 2026-10-17 — Restored delivery and private repository upload
 
 ### Scope and verified status
